@@ -25,7 +25,13 @@
 
 ## 安装
 
-从仓库拿到目录后直接用本地路径安装：
+从 npm 安装：
+
+```sh
+magpie plugin add npm:pstack-magpie-control
+```
+
+或者从仓库拿到目录后用本地路径安装：
 
 ```sh
 git clone https://github.com/lei1024/pstack-magpie-control.git

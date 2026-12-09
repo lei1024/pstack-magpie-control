@@ -47,5 +47,8 @@
   "homepage": "https://github.com/lei1024/pstack-magpie-control#readme",
   "bugs": {
     "url": "https://github.com/lei1024/pstack-magpie-control/issues"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org"
   }
 }
