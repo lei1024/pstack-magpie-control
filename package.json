@@ -1,0 +1,51 @@
+{
+  "name": "pstack-magpie-control",
+  "version": "0.2.0",
+  "description": "Control pstack role models and magpie's per-agent model from a magpie page. 在 magpie 窗口里集中调整本机各个 agent 的 pstack 角色模型与 magpie 主模型",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib",
+    "page",
+    "ui",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "magpie",
+    "magpie-page",
+    "magpie-plugin",
+    "pstack",
+    "claude-code",
+    "models"
+  ],
+  "license": "MIT",
+  "engines": {
+    "magpie": ">=0.1.1340"
+  },
+  "magpie": {
+    "page": {
+      "title": "pstack control",
+      "titles": {
+        "zh": "pstack 模型控制",
+        "zh-TW": "pstack 模型控制",
+        "ja": "pstack モデル管理"
+      },
+      "file": "page/index.html",
+      "icon": "page/icon.svg",
+      "service": {
+        "port": 3773
+      },
+      "keepAlive": true
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lei1024/pstack-magpie-control.git"
+  },
+  "homepage": "https://github.com/lei1024/pstack-magpie-control#readme",
+  "bugs": {
+    "url": "https://github.com/lei1024/pstack-magpie-control/issues"
+  }
+}

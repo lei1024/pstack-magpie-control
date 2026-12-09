@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pstack 模型控制</title>
+<link rel="stylesheet" href="launcher.css">
+<script src="_magpie/bridge.js"></script>
+</head>
+<body>
+<main>
+  <h1>正在连接 pstack 控制服务…</h1>
+  <p id="hint">如果几秒后仍停在这里，说明本地服务还没起来。重新打开这个页面即可重试。</p>
+  <div class="row"><button id="retry" type="button">重试</button></div>
+  <pre id="remote" hidden></pre>
+</main>
+<script src="boot.js"></script>
+</body>
+</html>

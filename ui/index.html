@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pstack 模型控制</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="mark">ps</span>
+    <div class="brand-text">
+      <h1>pstack 模型控制</h1>
+      <p id="subtitle">本机各 agent 的 pstack 角色与 magpie 模型</p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <span id="catalog-source" class="muted"></span>
+    <button id="refresh" class="button" type="button">刷新</button>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="rail">
+    <div class="rail-tools">
+      <input id="search" type="search" placeholder="筛选 agent" autocomplete="off">
+      <select id="scope" aria-label="显示范围">
+        <option value="attached">已接入</option>
+        <option value="all">全部</option>
+      </select>
+    </div>
+    <div id="agents" class="agent-list"></div>
+    <p class="rail-foot">模型表改动会立即写回磁盘，并留一份 .bak 备份。</p>
+  </aside>
+
+  <main class="main">
+    <section id="empty" class="empty">
+      <h2>还没有可编辑的模型表</h2>
+      <p>先在本机用 pstack 的 <code>/setup-pstack</code> 初始化一个 agent，或把显示范围切到“全部”手动初始化。</p>
+    </section>
+    <section id="agent" class="agent-view" hidden></section>
+  </main>
+</div>
+
+<dialog id="editor" class="editor">
+  <form method="dialog" id="editor-form"></form>
+</dialog>
+
+<div id="toast" class="toast" role="status" hidden></div>
+<datalist id="model-list"></datalist>
+<script src="app.js"></script>
+</body>
+</html>
